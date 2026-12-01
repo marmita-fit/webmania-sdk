@@ -10,7 +10,7 @@ by adding `webmania_nfe` to your list of dependencies in `mix.exs`:
 ```elixir
 def deps do
   [
-    {:webmania_nfe, "~> 0.1.0"}
+    {:webmania_nfe, "~> 0.3.4"}
   ]
 end
 ```

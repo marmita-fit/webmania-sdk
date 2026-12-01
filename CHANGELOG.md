@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## v0.3.4 (2026-12-01)
 
 ### Changed
 - Accept `httpoison ~> 3.0` besides `~> 2.1`. httpoison 3 runs on hackney 4, which fixes several CVEs of hackney 1.x. hackney 4 needs OTP 27 or later, so on older OTP keep httpoison 2.
