@@ -38,7 +38,7 @@ defmodule WebmaniaNfe.MixProject do
   # Run "mix help deps" to learn about dependencies.
   defp deps do
     [
-      {:httpoison, "~> 2.1"},
+      {:httpoison, "~> 2.1 or ~> 3.0"},
       {:exconstructor, "~> 1.2.9"},
       {:poison, ">= 3.0.0 and <= 7.0.0"},
       {:ex_json_schema, "~> 0.11.2"},
