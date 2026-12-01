@@ -7,7 +7,7 @@ defmodule Integration.CancelTest do
   end
 
   test "cancel invoice with chave and motivo", %{bypass: bypass} do
-    Bypass.expect_once(bypass, "PUT", "/1/nfe/cancelamento/", fn conn ->
+    Bypass.expect_once(bypass, "PUT", "/1/nfe/cancelar/", fn conn ->
       {:ok, body, conn} = Plug.Conn.read_body(conn)
       decoded = Poison.decode!(body)
 
